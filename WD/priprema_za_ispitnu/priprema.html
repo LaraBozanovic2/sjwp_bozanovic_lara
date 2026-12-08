@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: white;
+        color: black;
+        font-family: "Times New Roman", Times, serif;
+      }
+      .naslov-tablice {
+        text-align: center;
+        font-weight: bold;
+        margin-top: 20px;
+        margin-bottom: 10px;
+        
+       
+      
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        border: 1px solid black;
+        
+      }
+      th,
+      td {
+        border: 1px solid rgb(0, 0, 0);
+        padding: 8px;
+        
+      }
+      th,
+      .nar {
+        background-color: rgb(197, 98, 61);
+        text-align: center;
+        font-weight: bold;
+        
+        }
+      .slika {
+        text-align: center;
+      }
+      img {
+        width: 80px;
+        height: auto;
+        margin: 5px;
+        display: block;
+      }
+      hr {
+        width: 60%;
+        height: 3px;
+        background-color: white;
+        border: none;
+        margin: 15px;
+      }
+      .gumb {
+        color: rgb(38, 40, 151);
+        text-align: left;
+        display: block;
+        margin-left: 0;
+        font-size: 12px;
+      }
+      .nara{
+        background-color: rgb(197,98,61);
+      }
+      .druga{
+        background-color: rgb(197, 98, 61);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="naslov-tablice">Podjela priključaka
+    <table>
+      <tr>
+        <th>Skupina priključaka</th>
+        <th>Vrste priključaka</th>
+        <th colspan="4">
+          Primjeri vanjskih jedinica koje se mogu priključiti na pojedini
+          priključak
+        </th>
+        </div>
+      </tr>
+
+      <tr>
+        <td rowspan="2" class="druga"">
+          Priključci za priključivanje vanjskih jedinica
+        </td>
+        <td>USB priključci</td>
+        <td class="slika">
+          tipkovnica<img src="/slike/tipkovnica.jpg" alt="tipkovnica" />
+        </td>
+        <td class="slika">
+          USB stick<img src="/slike/usb.jpg" alt="USB stick" />
+        </td>
+        <td class="slika">
+          vanjski disk <img src="/slike/images (2).jpg" alt="vanjski disk" />
+        </td>
+        <td class="slika">
+          računalni miš<img src="/slike/MT1113B-4.jpg" alt="računalni miš" />
+        </td>
+      </tr>
+      <tr>
+        <td>e SATA priključci</td>
+        <td colspan="4" class="slika">
+          vanjski tvrdi disk<img
+            src="/slike/0363836_tvrdi-disk-vanjski-2000-gb-verbatim-store-n-go-25-usb-30-srebrni-051520656_550.jpg"
+            alt="vanjski tvrdi disk"
+          />
+        </td>
+      </tr>
+      <tr>
+        <td rowspan="2" class="nara">PS/2 priključci</td>
+        <td>priključak za miš</td>
+        <td colspan="4" class="slika" style="text-align: center">
+          miš
+          <img
+            src="/slike/mis-sbox-m-901bl-zicani-plavi-89635-m-901bl.jpg"
+            alt="miš"
+          />
+        </td>
+      </tr>
+      <tr>
+        <td>priključak za tipkovnicu</td>
+        <td colspan="4" class="slika">
+          tipkovnica<img src="/slike/tipkovnica2.jpg" alt="tipkovnica" />
+        </td>
+      </tr>
+    </table>
+    <hr />
+
+    <a href="tablica_2.html" class="gumb" >Sljedeća tablica</a>
+  </body>
+</html>
